@@ -1,0 +1,5 @@
+Content Requirement:
+All of these designs were meant to come before this design here: C:\Users\redst\Downloads\working\1_school\gitHub\ThisSemester\model_A_viewer
+1.	Wireframe - Annotated Wireframes for all your UI screens., including placement of elements like buttons, images, and text for all pages for your website (30 pts.)
+2.	A non-Interactive prototype for 3-4 of the wireframed pages (30 pts.) For this number, I already have most of the wireframes: C:\Users\redst\Downloads\working\1_school\gitHub\ThisSemester\wireframe_model\instructions\wireframes
+3.	A logo for your website (30 pts.) For this number, I have these details for the design: C:\Users\redst\Downloads\working\1_school\gitHub\ThisSemester\wireframe_model\instructions\logo design plans.txt

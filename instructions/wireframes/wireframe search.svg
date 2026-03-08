@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 210 297"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="wireframe search.svg"
+   inkscape:export-filename="wireframe search.jpg"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.51213161"
+     inkscape:cx="250.91207"
+     inkscape:cy="528.18454"
+     inkscape:window-width="1920"
+     inkscape:window-height="1094"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath1">
+      <rect
+         style="fill:#000000;stroke:#1a73e8;stroke-width:0"
+         id="rect2"
+         width="186.063"
+         height="134.26579"
+         x="14.207367"
+         y="13.756749" />
+    </clipPath>
+    <clipPath
+       clipPathUnits="userSpaceOnUse"
+       id="clipPath2">
+      <rect
+         style="fill:#cccccc;stroke:#000000;stroke-width:0"
+         id="rect4"
+         width="361.64206"
+         height="263.99872"
+         x="-454.11911"
+         y="-1.5498946" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="129.32788"
+       y="188.87234"
+       id="text3-01-1"><tspan
+         sodipodi:role="line"
+         id="tspan3-2-89"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="129.32788"
+         y="188.87234">Document Type</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="128.18338"
+       y="173.81006"
+       id="text3-01-1-5"><tspan
+         sodipodi:role="line"
+         id="tspan3-2-89-2"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="128.18338"
+         y="173.81006">Matched Data</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="26.592331"
+       y="178.77296"
+       id="text3-01-1-5-3"><tspan
+         sodipodi:role="line"
+         id="tspan3-2-89-2-2"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="26.592331"
+         y="178.77296">Larger Snippet Preview</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:1.14571;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-7"
+       width="184.29173"
+       height="86.9067"
+       x="13.272852"
+       y="160.92067" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="169.1142"
+       y="188.66281"
+       id="text3-01-7"><tspan
+         sodipodi:role="line"
+         id="tspan3-2-8"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="169.1142"
+         y="188.66281">Tenant</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="133.12971"
+       y="204.93669"
+       id="text3-01-0"><tspan
+         sodipodi:role="line"
+         id="tspan3-2-1"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="133.12971"
+         y="204.93669">Property</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.162916;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-7"
+       width="28.993494"
+       height="11.169709"
+       x="126.13651"
+       y="182.75662" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.162916;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-7-9"
+       width="28.993494"
+       height="11.169709"
+       x="160.62732"
+       y="182.75668" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.162916;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-7-6"
+       width="28.993494"
+       height="11.169709"
+       x="126.13651"
+       y="198.46516" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="172.68172"
+       y="205.01698"
+       id="text3-01-1-3"><tspan
+         sodipodi:role="line"
+         id="tspan3-2-89-9"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="172.68172"
+         y="205.01698">Unit</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.162916;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-7-6-8"
+       width="28.993494"
+       height="11.169709"
+       x="161.59517"
+       y="198.4651" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="163.79747"
+       y="232.86438"
+       id="text3-01-1-3-7"><tspan
+         sodipodi:role="line"
+         id="tspan3-2-89-9-8"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="163.79747"
+         y="232.86438">Open Profile</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.162916;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-7-6-8-3"
+       width="28.993494"
+       height="11.169709"
+       x="157.81207"
+       y="226.18335" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:1.3543;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3"
+       width="184.08315"
+       height="121.57073"
+       x="13.37715"
+       y="21.828793"
+       sodipodi:insensitive="true" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.44184;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8"
+       width="167.17181"
+       height="14.24889"
+       x="22.290054"
+       y="125.25212" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.3425;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-2"
+       width="136.66074"
+       height="10.473494"
+       x="29.499935"
+       y="127.02328" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-2-6"
+       width="14.146444"
+       height="10.70459"
+       x="170.13719"
+       y="126.90781" />
+    <g
+       id="g4">
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+         x="38.919117"
+         y="46.24807"
+         id="text3-0-3"><tspan
+           sodipodi:role="line"
+           id="tspan3-0-3"
+           style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+           x="38.919117"
+           y="46.24807">Document Type</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+         x="28.920767"
+         y="60.366497"
+         id="text3-0-3-7"><tspan
+           sodipodi:role="line"
+           id="tspan3-0-3-2"
+           style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+           x="28.920767"
+           y="60.366497">Matched text preview of file</tspan></text>
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.740638;stroke-dasharray:none;stroke-opacity:1"
+         id="rect3-9"
+         width="167.16008"
+         height="40.039986"
+         x="21.41996"
+         y="38.31599" />
+      <rect
+         style="fill:none;stroke:#000000;stroke-width:0.37351;stroke-dasharray:none;stroke-opacity:1"
+         id="rect3-9-8-8"
+         width="129.47781"
+         height="13.146924"
+         x="26.313328"
+         y="55.091179" />
+    </g>
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.128936;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-3-0"
+       width="30.901052"
+       height="6.5642977"
+       x="49.320671"
+       y="12.764468" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="59.444382"
+       y="17.372118"
+       id="text3-7"><tspan
+         sodipodi:role="line"
+         id="tspan3-3"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="59.444382"
+         y="17.372118">Search</tspan></text>
+    <rect
+       style="fill:#cccccc;fill-opacity:1;stroke:#000000;stroke-width:0.128936;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-3"
+       width="30.901052"
+       height="6.5642977"
+       x="15.747691"
+       y="12.764468" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="22.965052"
+       y="17.372118"
+       id="text3-1"><tspan
+         sodipodi:role="line"
+         id="tspan3-5"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="22.965052"
+         y="17.372118">Dashboard</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.254817;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-7-6-8-34"
+       width="65.080254"
+       height="12.173749"
+       x="125.60615"
+       y="166.94382" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.634178;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-7-6-8-34-1"
+       width="95.021927"
+       height="51.643566"
+       x="21.759102"
+       y="170.06941" />
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="38.919197"
+       y="90.965446"
+       id="text3-0-3-0"><tspan
+         sodipodi:role="line"
+         id="tspan3-0-3-7"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="38.919197"
+         y="90.965446">Document Type</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="28.920847"
+       y="105.08387"
+       id="text3-0-3-7-8"><tspan
+         sodipodi:role="line"
+         id="tspan3-0-3-2-1"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="28.920847"
+         y="105.08387">Matched text preview of file</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="33.861889"
+       y="132.98027"
+       id="text3-0-3-7-8-6"><tspan
+         sodipodi:role="line"
+         id="tspan3-0-3-2-1-5"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="33.861889"
+         y="132.98027">Search bar</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:3.52778px;font-family:'Roboto Slab';-inkscape-font-specification:'Roboto Slab';letter-spacing:-0.171979px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+       x="172.67453"
+       y="133.07907"
+       id="text3-0-3-7-8-6-1"><tspan
+         sodipodi:role="line"
+         id="tspan3-0-3-2-1-5-9"
+         style="font-size:3.52778px;fill:#000000;stroke-width:0;stroke-dasharray:none"
+         x="172.67453"
+         y="133.07907">Upload</tspan></text>
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.740638;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-5"
+       width="167.16008"
+       height="40.039986"
+       x="21.42004"
+       y="83.033363" />
+    <rect
+       style="fill:none;stroke:#000000;stroke-width:0.37351;stroke-dasharray:none;stroke-opacity:1"
+       id="rect3-9-8-8-8"
+       width="129.47781"
+       height="13.146924"
+       x="26.313408"
+       y="99.808556" />
+  </g>
+</svg>

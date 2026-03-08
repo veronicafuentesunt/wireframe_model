@@ -1,0 +1,75 @@
+Mira Logo design
+MIRA Logo — Mirror M Concept (Finalized Design Guide)
+1. Core Idea
+The logo is built around a symmetrical, mirrored “M” that subtly suggests:
+•	Reflection → MIRA = mirror = clarity
+•	Duality → input vs. extracted output
+•	Balance → AI + human workflow
+•	Intelligence → clean, geometric structure
+It’s abstract enough to feel modern, but meaningful enough to feel intentional.
+________________________________________
+2. Shape & Structure
+Here’s how to build the Mirror M:
+Base Shape
+•	Two vertical strokes
+•	Two inward slanted strokes
+•	Mirrored perfectly across a vertical axis
+Visual Style
+•	Slightly rounded corners (not sharp)
+•	Medium thin line weight
+•	Clean geometric proportions
+•	Optional subtle gap between the mirrored halves
+Symbolic Touch
+Add a tiny glow or gradient highlight along the center axis to reinforce the “mirror” idea.
+________________________________________
+3. Color Palette (Greens + Blues, AI Modern)
+Primary Colors
+Purpose	Color	Hex
+Deep base	Midnight Blue	#0A1F33
+Intelligent accent	Deep Teal	#0F4C5C
+AI highlight	Emerald Green	#1FA774
+Secondary Accents
+Purpose	Color	Hex
+Glow / highlight	Aqua	#7FE3D1
+Light accent	Sky Blue	#4FA3FF
+Neutrals
+•	Soft Gray #F4F5F7
+•	Slate Gray #6B7280
+This palette gives MIRA a calm, intelligent, modern feel.
+________________________________________
+4. Typography
+Choose fonts that match the smooth, intelligent vibe.
+Wordmark Font (MIRA text)
+•	Montserrat SemiBold
+•	Poppins Medium
+•	Inter SemiBold
+Style
+•	All caps: MIRA
+•	Slight letter spacing (1–2%)
+•	No italics
+•	Clean, modern, confident
+________________________________________
+5. Logo Layout Options
+Option A — Horizontal Lockup
+[ Mirror M Icon ]   MIRA
+•	Icon on the left
+•	Wordmark on the right
+•	Perfect for login screens, dashboards, and headers
+Option B — Vertical Stack
+[ Mirror M Icon ]
+MIRA
+•	Great for splash screens and mobile layouts
+Option C — Icon Only
+[M]
+•	Perfect for sidebar icons
+•	App launcher
+•	Favicon
+________________________________________
+6. How This Logo Reflects MIRA’s Identity
+•	Mirror = clarity → MIRA extracts and reveals information
+•	Symmetry = intelligence → balanced, structured, AI driven
+•	Greens + blues = trust + insight
+•	Rounded geometry = modern + friendly
+•	Minimalism = enterprise ready
+It’s the perfect blend of creative, AI forward, and professional.
+

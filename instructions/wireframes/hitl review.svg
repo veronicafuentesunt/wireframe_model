@@ -1,0 +1,16 @@
+<svg width="210" height="205" viewBox="0 0 210 205" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="190" height="185" fill="none" stroke="black" stroke-width="1"/>
+  <line x1="60" y1="10" x2="60" y2="195" stroke="black" stroke-width="1"/>
+  <line x1="160" y1="10" x2="160" y2="195" stroke="black" stroke-width="1"/>
+  <text x="65" y="25" font-family="sans-serif" font-size="6">HITL Review Screen</text>
+  <rect x="65" y="35" width="90" height="20" fill="none" stroke="black" stroke-width="0.5"/>
+  <text x="70" y="45" font-family="sans-serif" font-size="4">Flagged Issue: Potential Error</text>
+  <rect x="65" y="65" width="90" height="30" fill="none" stroke="black" stroke-width="0.5"/>
+  <text x="70" y="75" font-family="sans-serif" font-size="4">System Extracted: $1,250.00</text>
+  <rect x="65" y="105" width="90" height="30" fill="none" stroke="black" stroke-width="0.5"/>
+  <text x="70" y="115" font-family="sans-serif" font-size="4">Human Correction: [________]</text>
+  <text x="15" y="25" font-family="sans-serif" font-size="5">Review Queue</text>
+  <rect x="15" y="35" width="40" height="15" fill="none" stroke="black" stroke-width="0.5"/>
+  <text x="165" y="25" font-family="sans-serif" font-size="5">Context Panel</text>
+  <rect x="165" y="35" width="40" height="50" fill="none" stroke="black" stroke-width="0.5"/>
+</svg>
